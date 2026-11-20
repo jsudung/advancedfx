@@ -106,7 +106,7 @@ with the previous run). A failing `CORE` line disables POV; any other failure di
 feature. When a hook changes in `MirvPov.cpp`, update its check in the script too. In game,
 `mirv_pov info` and the `mirv_pov: ... not found` console warnings show the same.
 
-Last run: client.dll / engine2.dll of 2026-10-23, 46/46 OK, offsets unchanged since 2026-10-19.
+Last run: client.dll / engine2.dll of 2026-11-20, 46/46 OK, offsets unchanged since 2026-10-19.
 
 ## Status (CS2 1.41.9.1, 2026-10-19)
 
